@@ -7,7 +7,7 @@
 ```text
 当前版本：1.0.16-alpha        mod id：isorropia
 1.20.1：Forge 47.x（[47,48)）/ Java 17   ·   1.21.1：NeoForge / Java 21
-必需依赖：TC4R 0.1.0-20777（运行版本 4.2.3.5-*-port.0.1.0-20777）、Curios
+必需依赖：TC4R 0.1.0-20794（运行版本 4.2.3.5-*-port.0.1.0-20794）、Curios
 ```
 
 ## 玩法介绍
